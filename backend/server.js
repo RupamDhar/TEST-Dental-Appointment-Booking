@@ -15,6 +15,10 @@ app.use(express.json());
 
 // --- API ---
 
+app.get(['/', '/api', '/api/'], (_req, res) => {
+  res.json({ ok: true, service: 'willow-lane-backend' });
+});
+
 app.get('/api/health', (_req, res) => {
   res.json({ ok: true });
 });
